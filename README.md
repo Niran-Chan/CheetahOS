@@ -4,7 +4,7 @@
 ## Build Folder Structure
 
 ```
-cria/
+CheetahOS/
 ├── src/
 │   └── init.c
 ├── scripts/
