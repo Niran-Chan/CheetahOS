@@ -1,0 +1,4 @@
+*.out
+linux-6.18.71-build/*
+!linux-6.18.71-build/.gitkeep
+
